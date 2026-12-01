@@ -1,0 +1,9 @@
+{
+  "name": "backup-cifrado-node",
+  "version": "1.0.0",
+  "description": "Backup cifrado (AES-256-GCM) com tar, retenção e envio S3 em Node.js puro, sem dependências",
+  "main": "backup-lib.js",
+  "scripts": { "test": "node --test" },
+  "engines": { "node": ">=22" },
+  "license": "UNLICENSED"
+}
